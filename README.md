@@ -12,10 +12,16 @@ Official site for announces and update news.
 
 
 
-## Content
+## Foundation
 
 
 - *Foundation* [https://fundacion.juanlezama.com](https://fundacion.juanlezama.com)
+
+
+
+## Content
+
+
 - *Products* [https://juanlezama.com](https://juanlezama.com)
 - *Blog* [https://steemit.com/@juanlezama](https://steemit.com/@juanlezama)
 - *Vlog* [https://youtube.com/user/juanlezamaoficial](http://youtube.com/user/juanlezamaoficial)
@@ -77,21 +83,21 @@ Official site for announces and update news.
 
 
 
-## GitHub Pages
+### GitHub Pages
 
 
 [GitHub Pages](https://pages.github.com). Websites for you and your projects. Hosted directly from your GitHub repository. Just edit, push, and your changes are live.
 
 
 
-## Markdown
+### Markdown
 
 
 Markdown is a way to write content for the web. Welcome to the Markdown Here [wiki!.](https://github.com/adam-p/markdown-here/wiki)
 
 
 
-## License
+### License
 
 
 This work is licensed under a [Creative Commons Attribution 4.0 International](http://creativecommons.org/licenses/by/4.0/) license.
