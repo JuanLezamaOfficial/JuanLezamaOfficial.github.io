@@ -15,7 +15,8 @@ Official site for announces and update news.
 ## Content
 
 
-- *Products* [https://meztizomusic.blogspot.com](https://meztizomusic.blogspot.com)
+- *Foundation* [https://fundacion.juanlezama.com](https://fundacion.juanlezama.com)
+- *Products* [https://juanlezama.com](https://juanlezama.com)
 - *Blog* [https://steemit.com/@juanlezama](https://steemit.com/@juanlezama)
 - *Vlog* [https://youtube.com/user/juanlezamaoficial](http://youtube.com/user/juanlezamaoficial)
 - *Repository* [https://github.com/JuanLezamaOfficial](https://github.com/JuanLezamaOfficial)
